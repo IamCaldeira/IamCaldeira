@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-labelledby="title desc">
+<title id="title">Perfil em três coordenadas</title>
+<desc id="desc">Gabriel Caldeira está em Caratinga, Minas Gerais; estuda Ciência da Computação na Doctum; e direciona sua formação para engenharia de software e desenvolvimento Full Stack.</desc>
+<style>
+  .scan { animation: scan 5s ease-in-out infinite alternate; }
+  .pulse { animation: pulse 2.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+  .pulse.delay { animation-delay: 1.4s; }
+  .trace { stroke-dasharray: 1; stroke-dashoffset: 1; animation: trace 5s ease-in-out infinite; }
+  @keyframes scan { from { transform: translateX(0); opacity: .18; } to { transform: translateX(1140px); opacity: .7; } }
+  @keyframes pulse { from { transform: scale(.65); opacity: .8; } to { transform: scale(2.4); opacity: 0; } }
+  @keyframes trace { 0%,12% { stroke-dashoffset: 1; } 64%,90% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 1; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="flow" x1="0" x2="1"><stop stop-color="#ff5330"/><stop offset=".55" stop-color="#8ea2ff"/><stop offset="1" stop-color="#ff5330"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8ea2ff" stroke-opacity=".055"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="1199" height="183" rx="14" fill="#08070d" stroke="#dcdfff" stroke-opacity=".16"/>
+<rect x="1" y="1" width="1198" height="182" rx="13" fill="url(#grid)"/>
+<text x="30" y="28" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing="1.5">COORDENADAS / PERFIL GC</text>
+<text x="1170" y="28" text-anchor="end" fill="#6e6b80" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.1">01 — 03</text>
+<path d="M30 43H1170" stroke="#dcdfff" stroke-opacity=".13"/>
+<path class="trace" pathLength="1" d="M30 43H1170" fill="none" stroke="url(#flow)" stroke-width="1.5"/>
+<rect class="scan" x="30" y="41.5" width="88" height="3" rx="1.5" fill="#ff5330"/>
+
+<g>
+  <rect x="30" y="57" width="356" height="102" rx="8" fill="#100e18" stroke="#dcdfff" stroke-opacity=".15"/>
+  <path d="M30 65a8 8 0 0 1 8-8h54v2H38a6 6 0 0 0-6 6z" fill="#ff5330"/>
+  <circle class="pulse" cx="62" cy="91" r="5" fill="none" stroke="#ff5330"/>
+  <circle cx="62" cy="91" r="3" fill="#ff5330"/>
+  <text x="82" y="89" fill="#777487" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing="1.2">BASE</text>
+  <text x="52" y="121" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19" font-weight="650">Caratinga, MG</text>
+  <text x="52" y="143" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="12">Brasil · onde tudo começa</text>
+</g>
+<g>
+  <rect x="422" y="57" width="356" height="102" rx="8" fill="#100e18" stroke="#dcdfff" stroke-opacity=".15"/>
+  <path d="M422 65a8 8 0 0 1 8-8h54v2h-54a6 6 0 0 0-6 6z" fill="#8ea2ff"/>
+  <circle class="pulse delay" cx="454" cy="91" r="5" fill="none" stroke="#8ea2ff"/>
+  <circle cx="454" cy="91" r="3" fill="#8ea2ff"/>
+  <text x="474" y="89" fill="#777487" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing="1.2">AGORA</text>
+  <text x="444" y="121" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19" font-weight="650">Ciência da Computação</text>
+  <text x="444" y="143" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="12">Rede de Ensino Doctum · conclusão prevista 2028</text>
+</g>
+<g>
+  <rect x="814" y="57" width="356" height="102" rx="8" fill="#100e18" stroke="#dcdfff" stroke-opacity=".15"/>
+  <path d="M814 65a8 8 0 0 1 8-8h54v2h-54a6 6 0 0 0-6 6z" fill="#ff5330"/>
+  <circle class="pulse" cx="846" cy="91" r="5" fill="none" stroke="#ff5330"/>
+  <circle cx="846" cy="91" r="3" fill="#ff5330"/>
+  <text x="866" y="89" fill="#777487" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing="1.2">DIREÇÃO</text>
+  <text x="836" y="121" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19" font-weight="650">Engenharia de software</text>
+  <text x="836" y="143" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="12">Desenvolvimento Full Stack · construindo passo a passo</text>
+</g>
+</svg>

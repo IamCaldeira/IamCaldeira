@@ -18,9 +18,9 @@ Sou **Gabriel Caldeira**, estudante de Ciência da Computação na **Rede de Ens
 
 Essa curiosidade virou projetos de software para situações concretas — patrimônio, frotas e aprendizagem. Atualmente construo minha base em **engenharia de software** e **desenvolvimento Full Stack**. Minha previsão de conclusão da graduação é **dezembro de 2028**.
 
-| BASE | AGORA | DIREÇÃO |
-|:--|:--|:--|
-| Caratinga, Minas Gerais | Ciência da Computação · Doctum | Engenharia de software · Full Stack |
+<p align="center">
+  <img src="assets/tabela-perfil.svg" alt="Perfil em três coordenadas: Caratinga, Minas Gerais; Ciência da Computação na Doctum, com conclusão prevista para 2028; direção em engenharia de software e desenvolvimento Full Stack." width="100%">
+</p>
 
 <img src="assets/divisor-estatico.svg" alt="" width="100%">
 
@@ -30,11 +30,15 @@ Essa curiosidade virou projetos de software para situações concretas — patri
   <img src="assets/projetos.svg" alt="Três projetos ilustrados: Argos lê plaquetas patrimoniais e sincroniza o inventário; Pharos registra a frota em campo e acompanha a vistoria; MyAcademy organiza cursos em vídeo, anotações e progresso." width="100%">
 </p>
 
-| PROJETO | O QUE RESOLVE | EXPERIMENTE |
-|:--|:--|:--|
-| [**ARGOS**](https://github.com/IamCaldeira/Argos) | Inventário patrimonial com leitura de plaquetas pela câmera, vistoria offline, sincronização, comparação e relatórios PDF/Excel. | [Simulador](https://iamcaldeira.github.io/simulador-argos/) · [Código](https://github.com/IamCaldeira/Argos) |
-| [**PHAROS**](https://github.com/IamCaldeira/Pharos) | Vistoria de frota municipal com fotos padronizadas, GPS, operação offline, painel e relatórios verificáveis. | [Simulador](https://iamcaldeira.github.io/simulador-pharos/) · [Código](https://github.com/IamCaldeira/Pharos) |
-| [**MYACADEMY**](https://github.com/IamCaldeira/MyAcademy) | Biblioteca local de cursos em vídeo, com progresso, notas, metas e histórico — sem depender de internet. | [Simulador](https://iamcaldeira.github.io/simulador-myacademy/) · [Código](https://github.com/IamCaldeira/MyAcademy) |
+<p align="center">
+  <img src="assets/tabela-projetos.svg" alt="Tabela visual de projetos: Argos organiza inventário patrimonial com leitura por câmera e sincronização; Pharos registra vistorias de frota com fotos e GPS; MyAcademy organiza cursos, progresso e anotações localmente." width="100%">
+</p>
+
+<p align="center">
+  <b>ARGOS</b> · <a href="https://github.com/IamCaldeira/Argos">Código</a> · <a href="https://iamcaldeira.github.io/simulador-argos/">Simulador</a>
+  &nbsp;&nbsp; <b>PHAROS</b> · <a href="https://github.com/IamCaldeira/Pharos">Código</a> · <a href="https://iamcaldeira.github.io/simulador-pharos/">Simulador</a>
+  &nbsp;&nbsp; <b>MYACADEMY</b> · <a href="https://github.com/IamCaldeira/MyAcademy">Código</a> · <a href="https://iamcaldeira.github.io/simulador-myacademy/">Simulador</a>
+</p>
 
 <img src="assets/divisor-estatico.svg" alt="" width="100%">
 
@@ -60,11 +64,9 @@ Na graduação, participo de atividades de **Projeto Integrador**: grupos identi
 
 ## <img src="assets/secao-05.svg" height="34" align="top" alt="05"> O que estou construindo a seguir
 
-| ETAPA | FOCO |
-|:--|:--|
-| **Agora** | Fortalecer fundamentos de programação, engenharia de software e arquitetura. |
-| **Próximo** | Evoluir como desenvolvedor Full Stack, conectando interface, servidor e dados. |
-| **Adiante** | Aprofundar redes, cloud computing e cibersegurança. |
+<p align="center">
+  <img src="assets/tabela-etapas.svg" alt="Roadmap: agora, fortalecer fundamentos de programação, engenharia de software e arquitetura; próximo, evoluir como desenvolvedor Full Stack; adiante, aprofundar redes, cloud computing e cibersegurança." width="100%">
+</p>
 
 <p align="center"><b>ATIVIDADE / CONTRIBUTION SNAKE</b></p>
 <p align="center">

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 296" width="1200" height="296" role="img" aria-labelledby="title desc">
+<title id="title">Três projetos, três problemas resolvidos</title>
+<desc id="desc">Argos organiza inventários patrimoniais com leitura por câmera, operação offline, sincronização e relatórios. Pharos registra vistorias de frotas com fotos, GPS e relatórios. MyAcademy organiza cursos em vídeo, progresso, anotações e metas localmente.</desc>
+<style>
+  .scan { animation: scan 6s ease-in-out infinite; }
+  .led { animation: blink 2.2s ease-in-out infinite; }
+  .led.delay1 { animation-delay: .7s; }.led.delay2 { animation-delay: 1.4s; }
+  .route { stroke-dasharray: 1; stroke-dashoffset: 1; animation: route 5.4s ease-in-out infinite; }
+  @keyframes scan { 0%,8% { transform: translateX(0); opacity: 0; } 28% { opacity: .65; } 88%,100% { transform: translateX(1140px); opacity: 0; } }
+  @keyframes blink { 0%,100% { opacity: .3; } 50% { opacity: 1; } }
+  @keyframes route { 0%,12% { stroke-dashoffset: 1; } 68%,90% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 1; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="warm" x1="0" x2="1"><stop stop-color="#ff5330"/><stop offset="1" stop-color="#8ea2ff"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8ea2ff" stroke-opacity=".045"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="1199" height="295" rx="14" fill="#08070d" stroke="#dcdfff" stroke-opacity=".16"/>
+<rect x="1" y="1" width="1198" height="294" rx="13" fill="url(#grid)"/>
+<text x="28" y="27" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing="1.5">PORTFÓLIO / SISTEMAS EM CAMPO</text>
+<text x="1172" y="27" text-anchor="end" fill="#6e6b80" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.1">03 PROJETOS · 03 CONTEXTOS</text>
+<path d="M28 42H1172" stroke="#dcdfff" stroke-opacity=".12"/>
+<path class="route" pathLength="1" d="M28 42H1172" fill="none" stroke="url(#warm)" stroke-width="1.4"/>
+<rect class="scan" x="28" y="40.5" width="105" height="3" rx="1.5" fill="#ff5330"/>
+<g fill="#777487" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1">
+  <text x="32" y="61">PROJETO / CONTEXTO</text><text x="284" y="61">O QUE RESOLVE</text><text x="924" y="61">FLUXO PRINCIPAL</text>
+</g>
+<path d="M28 70H1172" stroke="#dcdfff" stroke-opacity=".1"/>
+
+<g>
+  <rect x="18" y="72" width="1164" height="65" rx="5" fill="#100e18" fill-opacity=".92"/>
+  <rect x="18" y="72" width="2" height="65" rx="1" fill="#ff5330"/>
+  <circle class="led" cx="43" cy="96" r="3" fill="#ff5330"/>
+  <text x="57" y="101" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="15" letter-spacing="1">ARGOS</text>
+  <text x="32" y="122" fill="#777487" font-family="'DM Mono',Consolas,monospace" font-size="10">PATRIMÔNIO</text>
+  <path d="M254 82V127" stroke="#dcdfff" stroke-opacity=".1"/>
+  <text x="278" y="98" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">Inventário patrimonial com leitura pela câmera, vistoria offline,</text>
+  <text x="278" y="117" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">sincronização de dados e geração de relatórios.</text>
+  <path d="M896 82V127" stroke="#dcdfff" stroke-opacity=".1"/>
+  <text x="922" y="100" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">ATIVO → LEITURA</text>
+  <text x="922" y="118" fill="#a9a5ba" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">→ SINCRONIA</text>
+</g>
+<path d="M28 141H1172" stroke="#dcdfff" stroke-opacity=".1"/>
+<g>
+  <rect x="18" y="143" width="1164" height="65" rx="5" fill="#100e18" fill-opacity=".92"/>
+  <rect x="18" y="143" width="2" height="65" rx="1" fill="#8ea2ff"/>
+  <circle class="led delay1" cx="43" cy="167" r="3" fill="#8ea2ff"/>
+  <text x="57" y="172" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="15" letter-spacing="1">PHAROS</text>
+  <text x="32" y="193" fill="#777487" font-family="'DM Mono',Consolas,monospace" font-size="10">FROTAS</text>
+  <path d="M254 153V198" stroke="#dcdfff" stroke-opacity=".1"/>
+  <text x="278" y="169" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">Vistoria de frota municipal com fotos padronizadas, GPS,</text>
+  <text x="278" y="188" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">operação offline, painel e relatórios verificáveis.</text>
+  <path d="M896 153V198" stroke="#dcdfff" stroke-opacity=".1"/>
+  <text x="922" y="171" fill="#aebcff" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">CAMPO → REGISTRO</text>
+  <text x="922" y="189" fill="#a9a5ba" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">→ RELATÓRIO</text>
+</g>
+<path d="M28 212H1172" stroke="#dcdfff" stroke-opacity=".1"/>
+<g>
+  <rect x="18" y="214" width="1164" height="65" rx="5" fill="#100e18" fill-opacity=".92"/>
+  <rect x="18" y="214" width="2" height="65" rx="1" fill="#ff5330"/>
+  <circle class="led delay2" cx="43" cy="238" r="3" fill="#ff5330"/>
+  <text x="57" y="243" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="14" letter-spacing=".5">MYACADEMY</text>
+  <text x="32" y="264" fill="#777487" font-family="'DM Mono',Consolas,monospace" font-size="10">APRENDIZADO</text>
+  <path d="M254 224V269" stroke="#dcdfff" stroke-opacity=".1"/>
+  <text x="278" y="240" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">Biblioteca local de cursos em vídeo com progresso, notas,</text>
+  <text x="278" y="259" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">metas e histórico — sem depender de internet.</text>
+  <path d="M896 224V269" stroke="#dcdfff" stroke-opacity=".1"/>
+  <text x="922" y="242" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">CURSO → PROGRESSO</text>
+  <text x="922" y="260" fill="#a9a5ba" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">→ REVISÃO</text>
+</g>
+<path d="M28 284H1172" stroke="#dcdfff" stroke-opacity=".12"/>
+</svg>
