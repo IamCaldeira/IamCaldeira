@@ -37,8 +37,7 @@
   <text x="278" y="98" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">Inventário patrimonial com leitura pela câmera, vistoria offline,</text>
   <text x="278" y="117" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">sincronização de dados e geração de relatórios.</text>
   <path d="M896 82V127" stroke="#dcdfff" stroke-opacity=".1"/>
-  <text x="922" y="100" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">ATIVO → LEITURA</text>
-  <text x="922" y="118" fill="#a9a5ba" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">→ SINCRONIA</text>
+  <text x="922" y="106" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">SINCRONIA → ATIVO → LEITURA</text>
 </g>
 <path d="M28 141H1172" stroke="#dcdfff" stroke-opacity=".1"/>
 <g>
@@ -51,8 +50,7 @@
   <text x="278" y="169" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">Vistoria de frota municipal com fotos padronizadas, GPS,</text>
   <text x="278" y="188" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">operação offline, painel e relatórios verificáveis.</text>
   <path d="M896 153V198" stroke="#dcdfff" stroke-opacity=".1"/>
-  <text x="922" y="171" fill="#aebcff" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">CAMPO → REGISTRO</text>
-  <text x="922" y="189" fill="#a9a5ba" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">→ RELATÓRIO</text>
+  <text x="922" y="177" fill="#aebcff" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">RELATÓRIO → CAMPO → REGISTRO</text>
 </g>
 <path d="M28 212H1172" stroke="#dcdfff" stroke-opacity=".1"/>
 <g>
@@ -65,8 +63,7 @@
   <text x="278" y="240" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">Biblioteca local de cursos em vídeo com progresso, notas,</text>
   <text x="278" y="259" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14">metas e histórico — sem depender de internet.</text>
   <path d="M896 224V269" stroke="#dcdfff" stroke-opacity=".1"/>
-  <text x="922" y="242" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">CURSO → PROGRESSO</text>
-  <text x="922" y="260" fill="#a9a5ba" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">→ REVISÃO</text>
+  <text x="922" y="248" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing=".5">REVISÃO → CURSO → PROGRESSO</text>
 </g>
 <path d="M28 284H1172" stroke="#dcdfff" stroke-opacity=".12"/>
 </svg>
