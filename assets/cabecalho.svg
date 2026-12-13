@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d">
+<title id="t">Gabriel Caldeira — problemas reais. Soluções tecnológicas.</title>
+<desc id="d">Cabeçalho de perfil inspirado em um mapa de sistemas. Um núcleo conecta Argos, Pharos e MyAcademy; linhas, sinais e órbitas se acendem em sequência.</desc>
+<style>
+  .orbita { animation: giro 34s linear infinite; transform-origin: 938px 181px; }
+  .orbita2 { animation: giro 47s linear infinite reverse; transform-origin: 938px 181px; }
+  .scan { animation: varredura 7s ease-in-out infinite alternate; }
+  .pulso { animation: pulso 3.8s ease-out infinite; transform-origin: 938px 181px; }
+  .pulso2 { animation-delay: 1.9s; }
+  .sinal { animation: sinal 3.2s ease-in-out infinite; }
+  .s2 { animation-delay: 1.1s; }.s3 { animation-delay: 2.2s; }
+  .trace { stroke-dasharray: 1; stroke-dashoffset: 1; animation: trace 5.4s ease-in-out infinite; }
+  .ponto { animation: pisca 4s ease-in-out infinite; }
+  .cursor { animation: cursor 1.1s steps(1) infinite; }
+  @keyframes giro { to { transform: rotate(360deg); } }
+  @keyframes varredura { from { transform: translateY(0); opacity: .08; } to { transform: translateY(260px); opacity: .34; } }
+  @keyframes pulso { from { transform: scale(1); opacity: .55; } to { transform: scale(2.2); opacity: 0; } }
+  @keyframes sinal { 0%,100% { opacity: .28; } 50% { opacity: 1; } }
+  @keyframes trace { 0%,10% { stroke-dashoffset: 1; } 62%,90% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 1; } }
+  @keyframes pisca { 0%,100% { opacity: .3; } 50% { opacity: 1; } }
+  @keyframes cursor { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <clipPath id="card"><rect width="1200" height="360" rx="22"/></clipPath>
+  <radialGradient id="warm" cx=".8" cy=".47" r=".48"><stop stop-color="#ff5330" stop-opacity=".2"/><stop offset="1" stop-color="#ff5330" stop-opacity="0"/></radialGradient>
+  <linearGradient id="flow" x1="0" x2="1"><stop stop-color="#ff5330"/><stop offset=".58" stop-color="#8ea2ff"/><stop offset="1" stop-color="#ff5330"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8ea2ff" stroke-opacity=".065"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1200" height="360" fill="#08070d"/><rect width="1200" height="360" fill="url(#grid)"/><rect width="1200" height="360" fill="url(#warm)"/>
+  <g fill="none" stroke="#9cabeb" stroke-opacity=".16">
+    <path d="M50 104L131 58l84 38 62-59M70 310l69-55 67 19 75-62M570 38l54 45 64-15 58 53M1135 68l-66 37 61 47 39 82"/>
+    <path d="M131 58l8 197M215 96l-9 178M624 83l-12 94 84 47M1069 105l-34 105 95 59"/>
+  </g>
+  <g fill="#b9c5ff" opacity=".5"><circle cx="50" cy="104" r="2"/><circle cx="131" cy="58" r="2"/><circle cx="215" cy="96" r="2"/><circle cx="296" cy="37" r="2"/><circle cx="70" cy="310" r="2"/><circle cx="206" cy="274" r="2"/><circle cx="570" cy="38" r="2"/><circle cx="624" cy="83" r="2"/><circle cx="1135" cy="68" r="2"/><circle cx="1095" cy="357" r="2"/></g>
+  <rect class="scan" x="0" y="0" width="1200" height="1.5" fill="#ff5330"/>
+
+  <g font-family="'DM Mono',Consolas,monospace">
+    <rect x="58" y="54" width="182" height="27" fill="none" stroke="#ff5330"/>
+    <text x="71" y="72" fill="#ff5330" font-size="12" letter-spacing="1.5">GITHUB / PERFIL</text>
+    <text x="258" y="72" fill="#777487" font-size="11" letter-spacing="1.35">ESTUDANTE DE CIÊNCIA DA COMPUTAÇÃO</text>
+  </g>
+  <text x="56" y="160" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="57" font-weight="750" letter-spacing="-2.5">Gabriel Caldeira</text>
+  <text x="59" y="207" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="24">Problemas reais. <tspan fill="#ff5330">Soluções tecnológicas.</tspan></text>
+  <text x="60" y="253" fill="#858294" font-family="'DM Mono',Consolas,monospace" font-size="12" letter-spacing="1.5">CIÊNCIA DA COMPUTAÇÃO  /  REDE DE ENSINO DOCTUM</text>
+  <text x="60" y="282" fill="#858294" font-family="'DM Mono',Consolas,monospace" font-size="12" letter-spacing="1.5">CARATINGA — MG, BRASIL<tspan class="cursor" fill="#ff5330"> ▌</tspan></text>
+  <text x="60" y="325" fill="#5f5c70" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.2">OBSERVAR  →  MODELAR  →  CONSTRUIR  →  VALIDAR</text>
+
+  <g class="orbita" fill="none" stroke="#8ea2ff" stroke-opacity=".35">
+    <ellipse cx="938" cy="181" rx="205" ry="78" transform="rotate(-26 938 181)"/>
+    <circle cx="1140" cy="181" r="3" fill="#8ea2ff" stroke="none"/>
+  </g>
+  <g class="orbita2" fill="none" stroke="#ff5330" stroke-opacity=".42">
+    <ellipse cx="938" cy="181" rx="177" ry="56" transform="rotate(32 938 181)"/>
+    <circle cx="1115" cy="181" r="3" fill="#ff5330" stroke="none"/>
+  </g>
+  <path class="trace" pathLength="1" d="M938 181L808 91M938 181L1080 91M938 181L1080 270" fill="none" stroke="url(#flow)" stroke-width="1.5"/>
+  <g class="sinal" transform="translate(808 91)" font-family="'DM Mono',Consolas,monospace" text-anchor="middle">
+    <circle r="24" fill="#100e18" stroke="#ff5330"/><path d="M-10-8h20v16h-20zM-6-4v8m4-8v8m4-8v8m4-8v8" fill="none" stroke="#ff5330" stroke-width="1.5"/>
+    <text y="44" fill="#dcdfff" font-size="10" letter-spacing="1">ARGOS</text>
+  </g>
+  <g class="sinal s2" transform="translate(1080 91)" font-family="'DM Mono',Consolas,monospace" text-anchor="middle">
+    <circle r="24" fill="#100e18" stroke="#8ea2ff"/><path d="M-11 7l7-9 5 5 8-11M-11 10h22" fill="none" stroke="#8ea2ff" stroke-width="1.5"/>
+    <text y="44" fill="#dcdfff" font-size="10" letter-spacing="1">PHAROS</text>
+  </g>
+  <g class="sinal s3" transform="translate(1080 270)" font-family="'DM Mono',Consolas,monospace" text-anchor="middle">
+    <circle r="24" fill="#100e18" stroke="#ff5330"/><path d="M-5-9L9 0-5 9z" fill="#ff5330"/><path d="M-12 12h24" stroke="#8ea2ff"/>
+    <text y="44" fill="#dcdfff" font-size="10" letter-spacing="1">MYACADEMY</text>
+  </g>
+  <circle class="pulso" cx="938" cy="181" r="39" fill="none" stroke="#ff5330" stroke-width="1.5"/>
+  <circle class="pulso pulso2" cx="938" cy="181" r="39" fill="none" stroke="#ff5330" stroke-width="1.5"/>
+  <circle cx="938" cy="181" r="39" fill="#100e18" stroke="#ff5330" stroke-width="1.5"/>
+  <g transform="translate(917 160)" fill="none" stroke="#ff5330" stroke-width="2.8" stroke-linejoin="round"><path d="M37 9H18L8 19v21h21l12-12V19H25v9h7l-4 4H14V21l7-7h16Z"/><circle cx="40" cy="8" r="2.5" fill="#ff5330"/></g>
+  <g class="ponto" fill="#ff5330" filter="url(#glow)"><circle cx="738" cy="193" r="2"/><circle cx="1155" cy="204" r="2"/><circle cx="1017" cy="325" r="1.5"/></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="359" rx="22" fill="none" stroke="#dcdfff" stroke-opacity=".13"/>
+</svg>
