@@ -34,35 +34,35 @@
   <rect x=".5" y=".5" width="382" height="411" rx="15" fill="#100e18" stroke="#dcdfff" stroke-opacity=".17"/>
   <rect x="1" y="1" width="381" height="215" rx="14" fill="#151321"/>
   <rect x="1" y="1" width="381" height="215" rx="14" fill="url(#grid)"/>
-  <text x="20" y="25" fill="#858197" font-family="'DM Mono',Consolas,monospace" font-size="16" letter-spacing="1.5">PATRIMÔNIO / CAPTURA + SINCRONIA</text>
+  <text x="20" y="25" fill="#858197" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.5">PATRIMÔNIO / CAPTURA + SINCRONIA</text>
   <g transform="translate(89 112)">
     <rect x="-39" y="-70" width="78" height="142" rx="12" fill="#0c0b12" stroke="#dcdfff" stroke-opacity=".56"/>
     <rect x="-31" y="-57" width="62" height="111" rx="4" fill="#151421" stroke="#8ea2ff" stroke-opacity=".5"/>
-    <text x="-22" y="-37" fill="#8e8b9d" font-family="'DM Mono',Consolas,monospace" font-size="9">INVENTÁRIO</text>
+    <text x="-22" y="-37" fill="#8e8b9d" font-family="'DM Mono',Consolas,monospace" font-size="7">INVENTÁRIO</text>
     <rect x="-21" y="-27" width="42" height="42" rx="3" fill="#0b0a10" stroke="#8ea2ff"/>
-    <text x="0" y="-8" text-anchor="middle" fill="#dcdfff" font-family="'DM Mono',Consolas,monospace" font-size="12">PAT</text>
-    <text x="0" y="3" text-anchor="middle" fill="#8ea2ff" font-family="'DM Mono',Consolas,monospace" font-size="9">004217</text>
+    <text x="0" y="-8" text-anchor="middle" fill="#dcdfff" font-family="'DM Mono',Consolas,monospace" font-size="9">PAT</text>
+    <text x="0" y="3" text-anchor="middle" fill="#8ea2ff" font-family="'DM Mono',Consolas,monospace" font-size="7">004217</text>
     <path d="M-17 8v-9m4 9V-7m4 15v-9m4 9v-9m4 9V-7m4 15v-9" stroke="#dcdfff" stroke-width="1"/>
     <rect class="laser" x="-25" y="-25" width="50" height="1.5" fill="#ff5330" filter="url(#glow)"/>
     <rect class="ok" x="-22" y="23" width="44" height="15" rx="3" fill="#38c982"/>
-    <text class="ok" x="0" y="33" text-anchor="middle" fill="#071b10" font-family="'DM Mono',Consolas,monospace" font-size="9" font-weight="700">CONFERE</text>
+    <text class="ok" x="0" y="33" text-anchor="middle" fill="#071b10" font-family="'DM Mono',Consolas,monospace" font-size="7" font-weight="700">CONFERE</text>
   </g>
   <g transform="translate(163 109)" fill="none" stroke="#8ea2ff" stroke-opacity=".7">
     <path d="M0 0h44" stroke-dasharray="3 4"/><circle class="onda" cx="3" cy="0" r="7"/><circle class="onda o2" cx="3" cy="0" r="12"/>
   </g>
   <g transform="translate(258 104)">
     <rect x="-47" y="-49" width="94" height="94" rx="7" fill="#0e0d15" stroke="#dcdfff" stroke-opacity=".42"/>
-    <text x="-35" y="-31" fill="#858197" font-family="'DM Mono',Consolas,monospace" font-size="9">BASE SINCRONIZADA</text>
+    <text x="-35" y="-31" fill="#858197" font-family="'DM Mono',Consolas,monospace" font-size="7">BASE SINCRONIZADA</text>
     <path d="M-35-20H34M-35-7H34M-35 6H34M-35 19H34" stroke="#dcdfff" stroke-opacity=".13"/>
     <circle cx="-29" cy="-20" r="3" fill="#ff5330"/><circle cx="-29" cy="-7" r="3" fill="#69d49a"/><circle cx="-29" cy="6" r="3" fill="#8ea2ff"/><circle cx="-29" cy="19" r="3" fill="#8ea2ff"/>
     <path d="M-19-20H24M-19-7H11M-19 6H27M-19 19H18" stroke="#9ca7c5" stroke-width="2"/>
   </g>
-  <text x="20" y="247" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="16" letter-spacing="1.5">01 / APP ANDROID + SITE</text>
-  <text x="20" y="282" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="32" letter-spacing="2">ARGOS</text>
-  <text x="20" y="307" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Cem olhos, sem perdas.</text>
-  <text x="20" y="333" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19">Lê a plaqueta. Registra o bem</text>
-  <text x="20" y="352" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19">e sincroniza o inventário.</text>
-  <g transform="translate(20 375)" font-family="'DM Mono',Consolas,monospace" font-size="12" fill="#aaa6b5">
+  <text x="20" y="247" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.5">01 / APP ANDROID + SITE</text>
+  <text x="20" y="282" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="26" letter-spacing="2">ARGOS</text>
+  <text x="20" y="307" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="13">Cem olhos, sem perdas.</text>
+  <text x="20" y="333" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="11">Lê a plaqueta. Registra o bem</text>
+  <text x="20" y="352" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="11">e sincroniza o inventário.</text>
+  <g transform="translate(20 375)" font-family="'DM Mono',Consolas,monospace" font-size="8" fill="#aaa6b5">
     <rect width="65" height="22" rx="3" fill="#1b1721" stroke="#ff5330" stroke-opacity=".45"/><text x="32" y="14" text-anchor="middle">OFFLINE</text>
     <rect x="73" width="76" height="22" rx="3" fill="#1b1721" stroke="#8ea2ff" stroke-opacity=".4"/><text x="111" y="14" text-anchor="middle">INVENTÁRIO</text>
     <rect x="157" width="70" height="22" rx="3" fill="#1b1721" stroke="#8ea2ff" stroke-opacity=".4"/><text x="192" y="14" text-anchor="middle">PDF + XLSX</text>
@@ -75,7 +75,7 @@
   <rect x=".5" y=".5" width="382" height="411" rx="15" fill="#100e18" stroke="#dcdfff" stroke-opacity=".17"/>
   <rect x="1" y="1" width="381" height="215" rx="14" fill="#151321"/>
   <rect x="1" y="1" width="381" height="215" rx="14" fill="url(#grid)"/>
-  <text x="20" y="25" fill="#858197" font-family="'DM Mono',Consolas,monospace" font-size="16" letter-spacing="1.5">CAMPO / FROTA + RASTREABILIDADE</text>
+  <text x="20" y="25" fill="#858197" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.5">CAMPO / FROTA + RASTREABILIDADE</text>
   <path d="M29 142C70 142 58 85 121 85s55 63 108 48 59-67 119-46" fill="none" stroke="#8ea2ff" stroke-opacity=".25" stroke-width="2"/>
   <path class="rota" pathLength="1" d="M29 142C70 142 58 85 121 85s55 63 108 48 59-67 119-46" fill="none" stroke="#ff5330" stroke-width="2"/>
   <circle class="pin" cx="29" cy="142" r="5" fill="#ff5330"/><circle class="pin p2" cx="348" cy="87" r="5" fill="#8ea2ff"/>
@@ -91,17 +91,17 @@
     <path d="M0 0v12m-7-7a10 10 0 0 0 14 0m-20-5a18 18 0 0 0 26 0"/>
     <circle cx="0" cy="21" r="2" fill="#ff5330" stroke="none"/>
   </g>
-  <g transform="translate(30 175)" font-family="'DM Mono',Consolas,monospace" font-size="12">
+  <g transform="translate(30 175)" font-family="'DM Mono',Consolas,monospace" font-size="8">
     <rect width="71" height="19" rx="3" fill="#101019" stroke="#dcdfff" stroke-opacity=".2"/><text x="35" y="13" text-anchor="middle" fill="#c6c3d2">GPS / 10:42</text>
     <rect x="78" width="77" height="19" rx="3" fill="#101019" stroke="#dcdfff" stroke-opacity=".2"/><text x="116" y="13" text-anchor="middle" fill="#c6c3d2">FOTO 04 / 11</text>
     <rect x="162" width="84" height="19" rx="3" fill="#101019" stroke="#dcdfff" stroke-opacity=".2"/><text x="204" y="13" text-anchor="middle" fill="#c6c3d2">SEM CONEXÃO</text>
   </g>
-  <text x="20" y="247" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="16" letter-spacing="1.5">02 / SERVIDOR + PAINEL + APP</text>
-  <text x="20" y="282" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="32" letter-spacing="2">PHAROS</text>
-  <text x="20" y="307" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Vigiar, registrar, comprovar.</text>
-  <text x="20" y="333" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19">Fotografa, localiza e registra</text>
-  <text x="20" y="352" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19">a vistoria com rastreabilidade.</text>
-  <g transform="translate(20 375)" font-family="'DM Mono',Consolas,monospace" font-size="12" fill="#aaa6b5">
+  <text x="20" y="247" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.5">02 / SERVIDOR + PAINEL + APP</text>
+  <text x="20" y="282" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="26" letter-spacing="2">PHAROS</text>
+  <text x="20" y="307" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="13">Vigiar, registrar, comprovar.</text>
+  <text x="20" y="333" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="11">Fotografa, localiza e registra</text>
+  <text x="20" y="352" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="11">a vistoria com rastreabilidade.</text>
+  <g transform="translate(20 375)" font-family="'DM Mono',Consolas,monospace" font-size="8" fill="#aaa6b5">
     <rect width="65" height="22" rx="3" fill="#1b1721" stroke="#ff5330" stroke-opacity=".45"/><text x="32" y="14" text-anchor="middle">OFFLINE</text>
     <rect x="73" width="58" height="22" rx="3" fill="#1b1721" stroke="#8ea2ff" stroke-opacity=".4"/><text x="102" y="14" text-anchor="middle">GPS</text>
     <rect x="139" width="76" height="22" rx="3" fill="#1b1721" stroke="#8ea2ff" stroke-opacity=".4"/><text x="177" y="14" text-anchor="middle">RELATÓRIOS</text>
@@ -114,12 +114,12 @@
   <rect x=".5" y=".5" width="382" height="411" rx="15" fill="#100e18" stroke="#dcdfff" stroke-opacity=".17"/>
   <rect x="1" y="1" width="381" height="215" rx="14" fill="#151321"/>
   <rect x="1" y="1" width="381" height="215" rx="14" fill="url(#grid)"/>
-  <text x="20" y="25" fill="#858197" font-family="'DM Mono',Consolas,monospace" font-size="16" letter-spacing="1.5">APRENDIZADO / BIBLIOTECA LOCAL</text>
+  <text x="20" y="25" fill="#858197" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.5">APRENDIZADO / BIBLIOTECA LOCAL</text>
   <g transform="translate(206 111)">
     <rect x="-112" y="-62" width="224" height="125" rx="7" fill="#0e0d15" stroke="#dcdfff" stroke-opacity=".45"/>
     <rect x="-103" y="-53" width="206" height="107" rx="3" fill="#171421"/>
-    <text x="-89" y="-33" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="12" letter-spacing="1">CONTINUAR ESTUDANDO</text>
-    <text x="-89" y="-13" fill="#e5e3ee" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600">Python — fundamentos</text>
+    <text x="-89" y="-33" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="8" letter-spacing="1">CONTINUAR ESTUDANDO</text>
+    <text x="-89" y="-13" fill="#e5e3ee" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="11" font-weight="600">Python — fundamentos</text>
     <rect x="-88" y="-2" width="119" height="52" rx="4" fill="#0a0910" stroke="#8ea2ff" stroke-opacity=".55"/>
     <path d="M-35 10l21 14-21 14z" fill="#ff5330"/>
     <circle class="pulso" cx="-25" cy="24" r="14" fill="none" stroke="#ff5330" stroke-opacity=".8"/>
@@ -134,12 +134,12 @@
   </g>
   <g class="orbita" fill="none" stroke="#8ea2ff" stroke-opacity=".44"><ellipse cx="206" cy="111" rx="141" ry="79" transform="rotate(-22 206 111)"/><circle cx="345" cy="64" r="3" fill="#ff5330" stroke="none"/></g>
   <g class="orbita2" fill="none" stroke="#ff5330" stroke-opacity=".4"><ellipse cx="206" cy="111" rx="156" ry="62" transform="rotate(28 206 111)"/><circle cx="346" cy="155" r="2.5" fill="#8ea2ff" stroke="none"/></g>
-  <text x="20" y="247" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="16" letter-spacing="1.5">03 / APLICATIVO LOCAL</text>
-  <text x="20" y="282" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="31" letter-spacing="1.3">MYACADEMY</text>
-  <text x="20" y="307" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Seu estudo, no seu próprio ritmo.</text>
-  <text x="20" y="333" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19">Estude com vídeo, notas e metas.</text>
-  <text x="20" y="352" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="19">Seu progresso fica no seu PC.</text>
-  <g transform="translate(20 375)" font-family="'DM Mono',Consolas,monospace" font-size="12" fill="#aaa6b5">
+  <text x="20" y="247" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.5">03 / APLICATIVO LOCAL</text>
+  <text x="20" y="282" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="25" letter-spacing="1.3">MYACADEMY</text>
+  <text x="20" y="307" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="13">Seu estudo, no seu próprio ritmo.</text>
+  <text x="20" y="333" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="11">Estude com vídeo, notas e metas.</text>
+  <text x="20" y="352" fill="#9995a8" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="11">Seu progresso fica no seu PC.</text>
+  <g transform="translate(20 375)" font-family="'DM Mono',Consolas,monospace" font-size="8" fill="#aaa6b5">
     <rect width="65" height="22" rx="3" fill="#1b1721" stroke="#ff5330" stroke-opacity=".45"/><text x="32" y="14" text-anchor="middle">OFFLINE</text>
     <rect x="73" width="70" height="22" rx="3" fill="#1b1721" stroke="#8ea2ff" stroke-opacity=".4"/><text x="108" y="14" text-anchor="middle">PROGRESSO</text>
     <rect x="151" width="72" height="22" rx="3" fill="#1b1721" stroke="#8ea2ff" stroke-opacity=".4"/><text x="187" y="14" text-anchor="middle">ANOTAÇÕES</text>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" role="img" aria-labelledby="t">
+<title id="t">Abrir repositório no GitHub</title>
+<rect x=".75" y=".75" width="238.5" height="62.5" rx="9" fill="#100e18" stroke="#ff5330" stroke-opacity=".8" stroke-width="1.5"/>
+<circle cx="30" cy="32" r="17" fill="#ff5330" fill-opacity=".12" stroke="#ff5330" stroke-opacity=".7"/>
+<path d="M25 25l-7 7 7 7m10-14 7 7-7 7m-1-18-7 20" fill="none" stroke="#ff8064" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="28" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="750" letter-spacing=".6">VER CÓDIGO</text>
+<text x="60" y="48" fill="#a9a5ba" font-family="'DM Mono',Consolas,monospace" font-size="12">repositório GitHub</text>
+<path d="M218 29v-8h-8m0 16 8-8m0 0h-14v16h14v-7" fill="none" stroke="#ff5330" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

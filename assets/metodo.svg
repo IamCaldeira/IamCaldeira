@@ -1,88 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="t d">
 <title id="t">Meu método para transformar problemas em soluções</title>
-<desc id="d">Sete etapas em dois níveis: identificar problemas reais, analisar necessidades, planejar soluções, organizar informações, desenvolver incrementalmente, priorizar o que funciona e entender como o sistema completo se conecta.</desc>
+<desc id="d">Sete etapas: identificar problemas reais, analisar necessidades, planejar soluções, organizar informações, desenvolver incrementalmente, buscar soluções funcionais e entender o sistema completo.</desc>
 <style>
-  .scan { animation: scan 7s ease-in-out infinite alternate; }
-  .pulse { animation: pulse 2.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
-  .p2 { animation-delay: .4s; }.p3 { animation-delay: .8s; }.p4 { animation-delay: 1.2s; }
-  .p5 { animation-delay: 1.6s; }.p6 { animation-delay: 2s; }.p7 { animation-delay: 2.4s; }
-  .trace { stroke-dasharray: 1; stroke-dashoffset: 1; animation: trace 8s ease-in-out infinite; }
-  @keyframes scan { from { transform: translateX(0); opacity: .18; } to { transform: translateX(1140px); opacity: .7; } }
-  @keyframes pulse { from { transform: scale(.7); opacity: .8; } to { transform: scale(2.2); opacity: 0; } }
-  @keyframes trace { 0%,10% { stroke-dashoffset: 1; } 65%,90% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 1; } }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  .viaja { animation:viaja 10.5s cubic-bezier(.45,0,.55,1) infinite; }
+  .acende { opacity:.15; animation:acende 10.5s ease-out infinite; }
+  .liga { stroke-dasharray:1;stroke-dashoffset:1;animation:liga 10.5s ease-in-out infinite; }
+  @keyframes viaja { 0% { transform:translateX(0);opacity:0; } 4% { opacity:1; } 86% { transform:translateX(1040px);opacity:1; } 92%,100% { transform:translateX(1040px);opacity:0; } }
+  @keyframes acende { 0% { opacity:1; } 30%,100% { opacity:.15; } }
+  @keyframes liga { 0%,4% { stroke-dashoffset:1; } 88%,100% { stroke-dashoffset:0; } }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; } }
 </style>
-<defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#ff5330"/><stop offset=".55" stop-color="#8ea2ff"/><stop offset="1" stop-color="#ff5330"/></linearGradient></defs>
-<rect x=".5" y=".5" width="1199" height="479" rx="15" fill="#08070d" stroke="#dcdfff" stroke-opacity=".15"/>
-<text x="30" y="34" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="17" letter-spacing="1.5">PROCESSO / DO CAMPO À IMPLEMENTAÇÃO</text>
-<text x="1170" y="34" text-anchor="end" fill="#858294" font-family="'DM Mono',Consolas,monospace" font-size="15" letter-spacing="1">7 ETAPAS · EM CICLO</text>
-<path d="M30 50H1170M30 239H1170" stroke="#dcdfff" stroke-opacity=".15"/>
-<path class="trace" pathLength="1" d="M30 50H1170M30 239H1170" fill="none" stroke="url(#line)" stroke-width="1.5"/>
-<rect class="scan" x="30" y="48.5" width="100" height="3" rx="1.5" fill="#ff5330"/>
-
-<g transform="translate(30 62)">
-  <rect width="270" height="162" rx="9" fill="#100e18" stroke="#dcdfff" stroke-opacity=".18"/>
-  <path d="M9 0h44" stroke="#ff5330" stroke-width="2"/>
-  <circle class="pulse" cx="26" cy="27" r="6" fill="none" stroke="#ff5330"/><circle cx="26" cy="27" r="4" fill="#ff5330"/>
-  <text x="43" y="32" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="17">01 / IDENTIFICAR</text>
-  <text x="18" y="72" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700">Começar pelo real</text>
-  <text x="18" y="111" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Encontrar um caso</text>
-  <text x="18" y="136" fill="#a9a5ba" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">real e observável</text>
+<defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#ff5330" stop-opacity="0"/><stop offset="1" stop-color="#ff5330"/></linearGradient></defs>
+<rect x=".5" y=".5" width="1199" height="259" rx="15" fill="#08070d" stroke="#dcdfff" stroke-opacity=".15"/>
+<text x="30" y="31" fill="#6e6b80" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.6">PROCESSO / DO CAMPO À IMPLEMENTAÇÃO</text>
+<line x1="80" y1="83" x2="1120" y2="83" stroke="#dcdfff" stroke-opacity=".17"/>
+<line class="liga" pathLength="1" x1="80" y1="83" x2="1120" y2="83" stroke="url(#line)" stroke-width="2"/>
+<g font-family="'DM Mono',Consolas,monospace" text-anchor="middle">
+  <g><circle cx="80" cy="83" r="9" fill="#08070d" stroke="#ff5330" stroke-width="2"/><circle class="acende" cx="80" cy="83" r="5" fill="#ff5330"/><text x="80" y="117" fill="#ff5330" font-size="10">01</text><text x="80" y="145" fill="#fff" font-size="11">IDENTIFICAR</text><text x="80" y="165" fill="#dcdfff" font-size="10">problemas reais</text><text x="80" y="201" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">Partir de uma necessidade</text><text x="80" y="216" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">concreta, observada no dia.</text></g>
+  <g><circle cx="253" cy="83" r="9" fill="#08070d" stroke="#ff5330" stroke-width="2"/><circle class="acende" cx="253" cy="83" r="5" fill="#ff5330" style="animation-delay:1.5s"/><text x="253" y="117" fill="#ff5330" font-size="10">02</text><text x="253" y="145" fill="#fff" font-size="11">ANALISAR</text><text x="253" y="165" fill="#dcdfff" font-size="10">necessidades</text><text x="253" y="201" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">Entender quem usa, o que</text><text x="253" y="216" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">precisa e quais são os limites.</text></g>
+  <g><circle cx="427" cy="83" r="9" fill="#08070d" stroke="#ff5330" stroke-width="2"/><circle class="acende" cx="427" cy="83" r="5" fill="#ff5330" style="animation-delay:3s"/><text x="427" y="117" fill="#ff5330" font-size="10">03</text><text x="427" y="145" fill="#fff" font-size="11">PLANEJAR</text><text x="427" y="165" fill="#dcdfff" font-size="10">soluções</text><text x="427" y="201" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">Definir escopo, etapas</text><text x="427" y="216" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">e estrutura antes de construir.</text></g>
+  <g><circle cx="600" cy="83" r="9" fill="#08070d" stroke="#ff5330" stroke-width="2"/><circle class="acende" cx="600" cy="83" r="5" fill="#ff5330" style="animation-delay:4.5s"/><text x="600" y="117" fill="#ff5330" font-size="10">04</text><text x="600" y="145" fill="#fff" font-size="11">ORGANIZAR</text><text x="600" y="165" fill="#dcdfff" font-size="10">informações</text><text x="600" y="201" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">Estruturar dados e fluxos</text><text x="600" y="216" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">para que o sistema faça sentido.</text></g>
+  <g><circle cx="773" cy="83" r="9" fill="#08070d" stroke="#ff5330" stroke-width="2"/><circle class="acende" cx="773" cy="83" r="5" fill="#ff5330" style="animation-delay:6s"/><text x="773" y="117" fill="#ff5330" font-size="10">05</text><text x="773" y="145" fill="#fff" font-size="11">DESENVOLVER</text><text x="773" y="165" fill="#dcdfff" font-size="10">incrementalmente</text><text x="773" y="201" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">Construir em partes pequenas</text><text x="773" y="216" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">e conferir cada passo.</text></g>
+  <g><circle cx="947" cy="83" r="9" fill="#08070d" stroke="#ff5330" stroke-width="2"/><circle class="acende" cx="947" cy="83" r="5" fill="#ff5330" style="animation-delay:7.5s"/><text x="947" y="117" fill="#ff5330" font-size="10">06</text><text x="947" y="145" fill="#fff" font-size="11">PRIORIZAR</text><text x="947" y="165" fill="#dcdfff" font-size="10">o que funciona</text><text x="947" y="201" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">Buscar soluções que resolvam</text><text x="947" y="216" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">o problema de fato.</text></g>
+  <g><circle cx="1120" cy="83" r="9" fill="#08070d" stroke="#ff5330" stroke-width="2"/><circle class="acende" cx="1120" cy="83" r="5" fill="#ff5330" style="animation-delay:9s"/><text x="1120" y="117" fill="#ff5330" font-size="10">07</text><text x="1120" y="145" fill="#fff" font-size="11">ENTENDER</text><text x="1120" y="165" fill="#dcdfff" font-size="10">o sistema completo</text><text x="1120" y="201" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">Conhecer como cada parte</text><text x="1120" y="216" fill="#777487" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="9">se conecta, da tela à estrutura.</text></g>
 </g>
-<g transform="translate(320 62)">
-  <rect width="270" height="162" rx="9" fill="#100e18" stroke="#dcdfff" stroke-opacity=".18"/>
-  <path d="M9 0h44" stroke="#8ea2ff" stroke-width="2"/>
-  <circle class="pulse p2" cx="26" cy="27" r="6" fill="none" stroke="#8ea2ff"/><circle cx="26" cy="27" r="4" fill="#8ea2ff"/>
-  <text x="43" y="32" fill="#aebcff" font-family="'DM Mono',Consolas,monospace" font-size="17">02 / ANALISAR</text>
-  <text x="18" y="72" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700">Ouvir e compreender</text>
-  <text x="18" y="111" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Ouvir quem usa</text>
-  <text x="18" y="136" fill="#a9a5ba" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">mapear necessidades</text>
-</g>
-<g transform="translate(610 62)">
-  <rect width="270" height="162" rx="9" fill="#100e18" stroke="#dcdfff" stroke-opacity=".18"/>
-  <path d="M9 0h44" stroke="#ff5330" stroke-width="2"/>
-  <circle class="pulse p3" cx="26" cy="27" r="6" fill="none" stroke="#ff5330"/><circle cx="26" cy="27" r="4" fill="#ff5330"/>
-  <text x="43" y="32" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="17">03 / PLANEJAR</text>
-  <text x="18" y="72" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700">Desenhar o caminho</text>
-  <text x="18" y="111" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Definir escopo</text>
-  <text x="18" y="136" fill="#a9a5ba" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">dividir as etapas</text>
-</g>
-<g transform="translate(900 62)">
-  <rect width="270" height="162" rx="9" fill="#100e18" stroke="#dcdfff" stroke-opacity=".18"/>
-  <path d="M9 0h44" stroke="#8ea2ff" stroke-width="2"/>
-  <circle class="pulse p4" cx="26" cy="27" r="6" fill="none" stroke="#8ea2ff"/><circle cx="26" cy="27" r="4" fill="#8ea2ff"/>
-  <text x="43" y="32" fill="#aebcff" font-family="'DM Mono',Consolas,monospace" font-size="17">04 / ORGANIZAR</text>
-  <text x="18" y="72" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700">Dar forma aos dados</text>
-  <text x="18" y="111" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Organizar os dados</text>
-  <text x="18" y="136" fill="#a9a5ba" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">desenhar os fluxos</text>
-</g>
-
-<g transform="translate(81 251)">
-  <rect width="330" height="162" rx="9" fill="#100e18" stroke="#dcdfff" stroke-opacity=".18"/>
-  <path d="M9 0h44" stroke="#ff5330" stroke-width="2"/>
-  <circle class="pulse p5" cx="26" cy="27" r="6" fill="none" stroke="#ff5330"/><circle cx="26" cy="27" r="4" fill="#ff5330"/>
-  <text x="43" y="32" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="17">05 / DESENVOLVER</text>
-  <text x="18" y="72" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700">Avançar em partes</text>
-  <text x="18" y="111" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Construir em partes</text>
-  <text x="18" y="136" fill="#a9a5ba" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">validar cada avanço</text>
-</g>
-<g transform="translate(435 251)">
-  <rect width="330" height="162" rx="9" fill="#100e18" stroke="#dcdfff" stroke-opacity=".18"/>
-  <path d="M9 0h44" stroke="#8ea2ff" stroke-width="2"/>
-  <circle class="pulse p6" cx="26" cy="27" r="6" fill="none" stroke="#8ea2ff"/><circle cx="26" cy="27" r="4" fill="#8ea2ff"/>
-  <text x="43" y="32" fill="#aebcff" font-family="'DM Mono',Consolas,monospace" font-size="17">06 / PRIORIZAR</text>
-  <text x="18" y="72" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700">Resolver o essencial</text>
-  <text x="18" y="111" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Atacar o problema</text>
-  <text x="18" y="136" fill="#a9a5ba" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">priorizar o essencial</text>
-</g>
-<g transform="translate(789 251)">
-  <rect width="330" height="162" rx="9" fill="#100e18" stroke="#dcdfff" stroke-opacity=".18"/>
-  <path d="M9 0h44" stroke="#ff5330" stroke-width="2"/>
-  <circle class="pulse p7" cx="26" cy="27" r="6" fill="none" stroke="#ff5330"/><circle cx="26" cy="27" r="4" fill="#ff5330"/>
-  <text x="43" y="32" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="17">07 / ENTENDER</text>
-  <text x="18" y="72" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700">Ver o sistema inteiro</text>
-  <text x="18" y="111" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">Conectar as partes</text>
-  <text x="18" y="136" fill="#a9a5ba" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="21">da tela aos dados</text>
-</g>
-<text x="1170" y="456" text-anchor="end" fill="#858294" font-family="'DM Mono',Consolas,monospace" font-size="15" letter-spacing="1">O CÓDIGO É UMA ETAPA — NÃO O PONTO DE PARTIDA</text>
+<g class="viaja"><rect x="16" y="81.5" width="66" height="3" fill="url(#line)"/><circle cx="80" cy="83" r="4" fill="#fff"/></g>
+<text x="1170" y="246" text-anchor="end" fill="#686577" font-family="'DM Mono',Consolas,monospace" font-size="9" letter-spacing="1.3">O CÓDIGO É UMA ETAPA — NÃO O PONTO DE PARTIDA</text>
 </svg>
