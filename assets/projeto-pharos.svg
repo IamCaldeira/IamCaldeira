@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 42" width="240" height="42" role="img" aria-labelledby="t">
+<title id="t">PHAROS — frotas</title>
+<rect x=".75" y=".75" width="238.5" height="40.5" rx="8" fill="#100e18" stroke="#8ea2ff" stroke-opacity=".65" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="4" height="39" rx="2" fill="#8ea2ff"/>
+<circle cx="20" cy="21" r="4" fill="#8ea2ff"/>
+<text x="34" y="27" fill="#fff" font-family="'DM Mono',Consolas,monospace" font-size="16" font-weight="700" letter-spacing="1.2">PHAROS</text>
+<text x="220" y="26" text-anchor="end" fill="#a9a5ba" font-family="'DM Mono',Consolas,monospace" font-size="12" letter-spacing="1">02</text>
+</svg>

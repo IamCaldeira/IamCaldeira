@@ -35,15 +35,15 @@ Essa curiosidade virou projetos de software para situações concretas — patri
 </p>
 
 <p align="center">
-  <b>ARGOS</b><br>
+  <a href="https://github.com/IamCaldeira/Argos"><img src="assets/projeto-argos.svg" alt="ARGOS — patrimônio" width="190"></a><br>
   <a href="https://github.com/IamCaldeira/Argos"><img src="assets/botao-codigo.svg" alt="Abrir código do Argos" width="190"></a>
   &nbsp;
   <a href="https://iamcaldeira.github.io/simulador-argos/"><img src="assets/botao-simulador.svg" alt="Abrir simulador do Argos" width="190"></a><br><br>
-  <b>PHAROS</b><br>
+  <a href="https://github.com/IamCaldeira/Pharos"><img src="assets/projeto-pharos.svg" alt="PHAROS — frotas" width="190"></a><br>
   <a href="https://github.com/IamCaldeira/Pharos"><img src="assets/botao-codigo.svg" alt="Abrir código do Pharos" width="190"></a>
   &nbsp;
   <a href="https://iamcaldeira.github.io/simulador-pharos/"><img src="assets/botao-simulador.svg" alt="Abrir simulador do Pharos" width="190"></a><br><br>
-  <b>MYACADEMY</b><br>
+  <a href="https://github.com/IamCaldeira/MyAcademy"><img src="assets/projeto-myacademy.svg" alt="MYACADEMY — aprendizado" width="190"></a><br>
   <a href="https://github.com/IamCaldeira/MyAcademy"><img src="assets/botao-codigo.svg" alt="Abrir código do MyAcademy" width="190"></a>
   &nbsp;
   <a href="https://iamcaldeira.github.io/simulador-myacademy/"><img src="assets/botao-simulador.svg" alt="Abrir simulador do MyAcademy" width="190"></a>
