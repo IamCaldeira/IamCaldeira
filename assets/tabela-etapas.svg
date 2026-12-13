@@ -13,8 +13,8 @@
 </style>
 <defs><linearGradient id="flowline" x1="0" x2="1"><stop stop-color="#ff5330"/><stop offset=".55" stop-color="#8ea2ff"/><stop offset="1" stop-color="#ff5330"/></linearGradient></defs>
 <rect x=".5" y=".5" width="1199" height="193" rx="14" fill="#08070d" stroke="#dcdfff" stroke-opacity=".16"/>
-<text x="28" y="27" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing="1.5">ROADMAP / APRENDER, APLICAR, AVANÇAR</text>
-<text x="1172" y="27" text-anchor="end" fill="#6e6b80" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.1">SEM ATALHOS · COM INTENÇÃO</text>
+<text x="28" y="27" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="17" letter-spacing="1.5">ROADMAP / APRENDER, APLICAR, AVANÇAR</text>
+<text x="1172" y="27" text-anchor="end" fill="#6e6b80" font-family="'DM Mono',Consolas,monospace" font-size="16" letter-spacing="1.1">SEM ATALHOS · COM INTENÇÃO</text>
 <path d="M28 42H1172" stroke="#dcdfff" stroke-opacity=".12"/>
 <path class="flow" pathLength="1" d="M28 42H1172" fill="none" stroke="url(#flowline)" stroke-width="1.4"/>
 <rect class="scan" x="28" y="40.5" width="100" height="3" rx="1.5" fill="#8ea2ff"/>
@@ -24,23 +24,23 @@
 <g>
   <circle class="pulse" cx="72" cy="74" r="5" fill="none" stroke="#ff5330"/>
   <circle cx="72" cy="74" r="4" fill="#ff5330"/>
-  <text x="44" y="105" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing="1.2">01 / AGORA</text>
-  <text x="44" y="132" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="650">Fortalecer fundamentos</text>
-  <text x="44" y="153" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="13">Programação · engenharia de software · arquitetura</text>
+  <text x="44" y="105" fill="#ff5330" font-family="'DM Mono',Consolas,monospace" font-size="17" letter-spacing="1.2">01 / AGORA</text>
+  <text x="44" y="132" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="650">Fortalecer fundamentos</text>
+  <text x="44" y="153" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="20">Programação · engenharia de software · arquitetura</text>
 </g>
 <g>
   <circle class="pulse delay" cx="600" cy="74" r="5" fill="none" stroke="#8ea2ff"/>
   <circle cx="600" cy="74" r="4" fill="#8ea2ff"/>
-  <text x="572" y="105" fill="#aebcff" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing="1.2">02 / PRÓXIMO</text>
-  <text x="572" y="132" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="650">Evoluir como Full Stack</text>
-  <text x="572" y="153" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="13">Conectar interface · servidor · dados</text>
+  <text x="572" y="105" fill="#aebcff" font-family="'DM Mono',Consolas,monospace" font-size="17" letter-spacing="1.2">02 / PRÓXIMO</text>
+  <text x="572" y="132" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="650">Evoluir como Full Stack</text>
+  <text x="572" y="153" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="20">Conectar interface · servidor · dados</text>
 </g>
 <g>
   <circle class="pulse" cx="1128" cy="74" r="5" fill="none" stroke="#ff5330" style="animation-delay:.7s"/>
   <circle cx="1128" cy="74" r="4" fill="#ff5330"/>
-  <text x="880" y="105" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="11" letter-spacing="1.2">03 / ADIANTE</text>
-  <text x="880" y="132" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="650">Explorar sistemas conectados</text>
-  <text x="880" y="153" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="13">Redes · cloud computing · cibersegurança</text>
+  <text x="880" y="105" fill="#ff8064" font-family="'DM Mono',Consolas,monospace" font-size="17" letter-spacing="1.2">03 / ADIANTE</text>
+  <text x="880" y="132" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="650">Explorar sistemas conectados</text>
+  <text x="880" y="153" fill="#858294" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="20">Redes · nuvem · cibersegurança</text>
 </g>
-<text x="1172" y="179" text-anchor="end" fill="#686577" font-family="'DM Mono',Consolas,monospace" font-size="9" letter-spacing="1">PRÓXIMA ETAPA: SEMPRE APRENDER</text>
+<text x="1172" y="179" text-anchor="end" fill="#686577" font-family="'DM Mono',Consolas,monospace" font-size="15" letter-spacing="1">PRÓXIMA ETAPA: SEMPRE APRENDER</text>
 </svg>

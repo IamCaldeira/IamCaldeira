@@ -39,14 +39,14 @@
 
   <g font-family="'DM Mono',Consolas,monospace">
     <rect x="58" y="54" width="182" height="27" fill="none" stroke="#ff5330"/>
-    <text x="71" y="72" fill="#ff5330" font-size="12" letter-spacing="1.5">GITHUB / PERFIL</text>
-    <text x="258" y="72" fill="#777487" font-size="11" letter-spacing="1.35">ESTUDANTE DE CIÊNCIA DA COMPUTAÇÃO</text>
+    <text x="71" y="72" fill="#ff5330" font-size="17" letter-spacing="1.5">GITHUB / PERFIL</text>
+    <text x="258" y="72" fill="#777487" font-size="16" letter-spacing="1.35">ESTUDANTE DE CIÊNCIA DA COMPUTAÇÃO</text>
   </g>
   <text x="56" y="160" fill="#fff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="57" font-weight="750" letter-spacing="-2.5">Gabriel Caldeira</text>
   <text x="59" y="207" fill="#dcdfff" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="24">Problemas reais. <tspan fill="#ff5330">Soluções tecnológicas.</tspan></text>
-  <text x="60" y="253" fill="#858294" font-family="'DM Mono',Consolas,monospace" font-size="12" letter-spacing="1.5">CIÊNCIA DA COMPUTAÇÃO  /  REDE DE ENSINO DOCTUM</text>
-  <text x="60" y="282" fill="#858294" font-family="'DM Mono',Consolas,monospace" font-size="12" letter-spacing="1.5">CARATINGA — MG, BRASIL<tspan class="cursor" fill="#ff5330"> ▌</tspan></text>
-  <text x="60" y="325" fill="#5f5c70" font-family="'DM Mono',Consolas,monospace" font-size="10" letter-spacing="1.2">OBSERVAR  →  MODELAR  →  CONSTRUIR  →  VALIDAR</text>
+  <text x="60" y="253" fill="#858294" font-family="'DM Mono',Consolas,monospace" font-size="17" letter-spacing="1.5">CIÊNCIA DA COMPUTAÇÃO  /  REDE DE ENSINO DOCTUM</text>
+  <text x="60" y="282" fill="#858294" font-family="'DM Mono',Consolas,monospace" font-size="17" letter-spacing="1.5">CARATINGA — MG, BRASIL<tspan class="cursor" fill="#ff5330"> ▌</tspan></text>
+  <text x="60" y="325" fill="#5f5c70" font-family="'DM Mono',Consolas,monospace" font-size="15" letter-spacing="1.2">OBSERVAR  →  MODELAR  →  CONSTRUIR  →  VALIDAR</text>
 
   <g class="orbita" fill="none" stroke="#8ea2ff" stroke-opacity=".35">
     <ellipse cx="938" cy="181" rx="205" ry="78" transform="rotate(-26 938 181)"/>
@@ -59,15 +59,15 @@
   <path class="trace" pathLength="1" d="M938 181L808 91M938 181L1080 91M938 181L1080 270" fill="none" stroke="url(#flow)" stroke-width="1.5"/>
   <g class="sinal" transform="translate(808 91)" font-family="'DM Mono',Consolas,monospace" text-anchor="middle">
     <circle r="24" fill="#100e18" stroke="#ff5330"/><path d="M-10-8h20v16h-20zM-6-4v8m4-8v8m4-8v8m4-8v8" fill="none" stroke="#ff5330" stroke-width="1.5"/>
-    <text y="44" fill="#dcdfff" font-size="10" letter-spacing="1">ARGOS</text>
+    <text y="44" fill="#dcdfff" font-size="15" letter-spacing="1">ARGOS</text>
   </g>
   <g class="sinal s2" transform="translate(1080 91)" font-family="'DM Mono',Consolas,monospace" text-anchor="middle">
     <circle r="24" fill="#100e18" stroke="#8ea2ff"/><path d="M-11 7l7-9 5 5 8-11M-11 10h22" fill="none" stroke="#8ea2ff" stroke-width="1.5"/>
-    <text y="44" fill="#dcdfff" font-size="10" letter-spacing="1">PHAROS</text>
+    <text y="44" fill="#dcdfff" font-size="15" letter-spacing="1">PHAROS</text>
   </g>
   <g class="sinal s3" transform="translate(1080 270)" font-family="'DM Mono',Consolas,monospace" text-anchor="middle">
     <circle r="24" fill="#100e18" stroke="#ff5330"/><path d="M-5-9L9 0-5 9z" fill="#ff5330"/><path d="M-12 12h24" stroke="#8ea2ff"/>
-    <text y="44" fill="#dcdfff" font-size="10" letter-spacing="1">MYACADEMY</text>
+    <text y="44" fill="#dcdfff" font-size="15" letter-spacing="1">MYACADEMY</text>
   </g>
   <circle class="pulso" cx="938" cy="181" r="39" fill="none" stroke="#ff5330" stroke-width="1.5"/>
   <circle class="pulso pulso2" cx="938" cy="181" r="39" fill="none" stroke="#ff5330" stroke-width="1.5"/>

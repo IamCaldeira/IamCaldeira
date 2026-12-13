@@ -24,7 +24,7 @@ jobs:
         with:
           github_user_name: IamCaldeira
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23ff5330&color_dots=%23110f16%2C%23251c27%2C%23503d53%2C%238ea2ff%2C%23ff5330
+            dist/github-contribution-grid-snake.svg?color_snake=%23ff5330&color_dots=%23110f16%2C%23493047%2C%23785572%2C%238ea2ff%2C%23ff5330
 
       - name: Publish SVG to output branch
         uses: crazy-max/ghaction-github-pages@v5

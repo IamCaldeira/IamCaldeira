@@ -35,9 +35,9 @@ Essa curiosidade virou projetos de software para situações concretas — patri
 </p>
 
 <p align="center">
-  <b>ARGOS</b> · <a href="https://github.com/IamCaldeira/Argos">Código</a> · <a href="https://iamcaldeira.github.io/simulador-argos/">Simulador</a>
-  &nbsp;&nbsp; <b>PHAROS</b> · <a href="https://github.com/IamCaldeira/Pharos">Código</a> · <a href="https://iamcaldeira.github.io/simulador-pharos/">Simulador</a>
-  &nbsp;&nbsp; <b>MYACADEMY</b> · <a href="https://github.com/IamCaldeira/MyAcademy">Código</a> · <a href="https://iamcaldeira.github.io/simulador-myacademy/">Simulador</a>
+  <b>ARGOS</b> · <a href="https://github.com/IamCaldeira/Argos">Código</a> · <a href="https://iamcaldeira.github.io/simulador-argos/">Simulador</a><br>
+  <b>PHAROS</b> · <a href="https://github.com/IamCaldeira/Pharos">Código</a> · <a href="https://iamcaldeira.github.io/simulador-pharos/">Simulador</a><br>
+  <b>MYACADEMY</b> · <a href="https://github.com/IamCaldeira/MyAcademy">Código</a> · <a href="https://iamcaldeira.github.io/simulador-myacademy/">Simulador</a>
 </p>
 
 <img src="assets/divisor-estatico.svg" alt="" width="100%">
@@ -72,6 +72,8 @@ Na graduação, participo de atividades de **Projeto Integrador**: grupos identi
 <p align="center">
   <img src="https://raw.githubusercontent.com/IamCaldeira/IamCaldeira/output/github-contribution-grid-snake.svg" alt="Snake percorrendo o gráfico de contribuições do GitHub, nas cores do perfil." width="100%">
 </p>
+
+Cada quadrado representa **um dia**; a cor indica o volume de contribuições daquele dia. Os commits não aparecem como quadrados individuais.
 
 ## <img src="assets/secao-06.svg" height="34" align="top" alt="06"> Vamos construir algo?
 
