@@ -7,6 +7,7 @@ on:
   push:
     branches:
       - main
+      - test/profile-readme
     paths:
       - ".github/workflows/snake.yml"
       - "README.md"
