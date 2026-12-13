@@ -26,28 +26,28 @@ Essa curiosidade virou projetos de software para situações concretas — patri
 
 ## <img src="assets/secao-02.svg" height="34" align="top" alt="02"> Três problemas. Três sistemas.
 
-<p align="center">
-  <img src="assets/projetos.svg" alt="Três projetos ilustrados: Argos lê plaquetas patrimoniais e sincroniza o inventário; Pharos registra a frota em campo e acompanha a vistoria; MyAcademy organiza cursos em vídeo, anotações e progresso." width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/tabela-projetos.svg" alt="Tabela visual de projetos: Argos organiza inventário patrimonial com leitura por câmera e sincronização; Pharos registra vistorias de frota com fotos e GPS; MyAcademy organiza cursos, progresso e anotações localmente." width="100%">
-</p>
-
-<p align="center">
-  <a href="https://github.com/IamCaldeira/Argos"><img src="assets/projeto-argos.svg" alt="ARGOS — patrimônio" width="190"></a><br>
-  <a href="https://github.com/IamCaldeira/Argos"><img src="assets/botao-codigo.svg" alt="Abrir código do Argos" width="190"></a>
-  &nbsp;
-  <a href="https://iamcaldeira.github.io/simulador-argos/"><img src="assets/botao-simulador.svg" alt="Abrir simulador do Argos" width="190"></a><br><br>
-  <a href="https://github.com/IamCaldeira/Pharos"><img src="assets/projeto-pharos.svg" alt="PHAROS — frotas" width="190"></a><br>
-  <a href="https://github.com/IamCaldeira/Pharos"><img src="assets/botao-codigo.svg" alt="Abrir código do Pharos" width="190"></a>
-  &nbsp;
-  <a href="https://iamcaldeira.github.io/simulador-pharos/"><img src="assets/botao-simulador.svg" alt="Abrir simulador do Pharos" width="190"></a><br><br>
-  <a href="https://github.com/IamCaldeira/MyAcademy"><img src="assets/projeto-myacademy.svg" alt="MYACADEMY — aprendizado" width="190"></a><br>
-  <a href="https://github.com/IamCaldeira/MyAcademy"><img src="assets/botao-codigo.svg" alt="Abrir código do MyAcademy" width="190"></a>
-  &nbsp;
-  <a href="https://iamcaldeira.github.io/simulador-myacademy/"><img src="assets/botao-simulador.svg" alt="Abrir simulador do MyAcademy" width="190"></a>
-</p>
+<table align="center" width="100%" cellpadding="12" cellspacing="10">
+  <tr>
+    <td align="center" valign="top" width="33%" bgcolor="#100e18">
+      <a href="https://github.com/IamCaldeira/Argos"><img src="assets/projeto-argos.svg" alt="ARGOS — patrimônio" width="180"></a>
+      <p><b>PATRIMÔNIO</b><br>Inventário com leitura pela câmera, operação offline e sincronização.</p>
+      <a href="https://github.com/IamCaldeira/Argos"><img src="assets/botao-codigo.svg" alt="Abrir código do Argos" width="180"></a><br>
+      <a href="https://iamcaldeira.github.io/simulador-argos/"><img src="assets/botao-simulador.svg" alt="Abrir simulador do Argos" width="180"></a>
+    </td>
+    <td align="center" valign="top" width="33%" bgcolor="#100e18">
+      <a href="https://github.com/IamCaldeira/Pharos"><img src="assets/projeto-pharos.svg" alt="PHAROS — frotas" width="180"></a>
+      <p><b>FROTAS</b><br>Vistorias em campo com fotos, GPS e relatórios verificáveis.</p>
+      <a href="https://github.com/IamCaldeira/Pharos"><img src="assets/botao-codigo.svg" alt="Abrir código do Pharos" width="180"></a><br>
+      <a href="https://iamcaldeira.github.io/simulador-pharos/"><img src="assets/botao-simulador.svg" alt="Abrir simulador do Pharos" width="180"></a>
+    </td>
+    <td align="center" valign="top" width="33%" bgcolor="#100e18">
+      <a href="https://github.com/IamCaldeira/MyAcademy"><img src="assets/projeto-myacademy.svg" alt="MYACADEMY — aprendizado" width="180"></a>
+      <p><b>APRENDIZADO</b><br>Cursos em vídeo, notas e progresso armazenados localmente.</p>
+      <a href="https://github.com/IamCaldeira/MyAcademy"><img src="assets/botao-codigo.svg" alt="Abrir código do MyAcademy" width="180"></a><br>
+      <a href="https://iamcaldeira.github.io/simulador-myacademy/"><img src="assets/botao-simulador.svg" alt="Abrir simulador do MyAcademy" width="180"></a>
+    </td>
+  </tr>
+</table>
 
 <img src="assets/divisor-estatico.svg" alt="" width="100%">
 
