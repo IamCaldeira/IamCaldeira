@@ -26,6 +26,14 @@ Essa curiosidade virou projetos de software para situações concretas — patri
 
 ## <img src="assets/secao-02.svg" height="34" align="top" alt="02"> Três problemas. Três sistemas.
 
+<p align="center">
+  <img src="assets/projetos.svg" alt="Três projetos ilustrados: Argos lê plaquetas patrimoniais e sincroniza o inventário; Pharos registra a frota em campo e acompanha a vistoria; MyAcademy organiza cursos em vídeo, anotações e progresso." width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/tabela-projetos.svg" alt="Tabela visual de projetos: Argos organiza inventário patrimonial com leitura por câmera e sincronização; Pharos registra vistorias de frota com fotos e GPS; MyAcademy organiza cursos, progresso e anotações localmente." width="100%">
+</p>
+
 <table align="center" width="100%" cellpadding="12" cellspacing="10">
   <tr>
     <td align="center" valign="top" width="33%" bgcolor="#100e18">
